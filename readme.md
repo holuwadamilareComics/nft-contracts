@@ -48,7 +48,13 @@ getgems is not responsible for users who use it for the purpose of deception. To
 - example testnet https://testnet.tonviewer.com/kQDiSfanFAN3IUZ6wIKy3KHo-inSdWU8oc0BI8TZPYUzNMRJ
 - example mainnet https://tonviewer.com/EQD2Kivo-msu8dsQNiMkPHMoEfmNA3oU-ZQ_yWejbN9vXmVu
 - contract description (ru): [description-ru.md](packages/contracts/nft-fixprice-sale-v4/description-ru.md)
+host: api.getgems.io
+collectionAddress: EQBum6h2dUZ9c2gKByIzvcaE5iptJaBYBPxnqY8sDTn1ztg6
+authorization: 1797801677189-mainnet-51052-a-Lp3VDpgqfvmJg0WEkP4ET8Ec59L0LVTSsqVrHUuqcXCIUxUX
 
+host: api.getgems.io
+collectionAddress: EQAhFgPuuzas3geGR6AQ0MuI-0bY_Uf7Wt5AKsGRSzpumIw-
+authorization: 1797683153279-mainnet-50953-a-cHjocQhetLL9JRzbS3VgshnSSqXEb2d15sEWOmFG7mR5SjlW
 
 #### [nft-fixprice-sale-v3r3.fc](packages%2Fcontracts%2Fsources%2Fnft-fixprice-sale-v3r3.fc)
 - code hash base64(JCIfpXHlQuBVx3vt/b9SfHr0YM/cfzRMRQeHtM+h600=)
